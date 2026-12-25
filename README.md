@@ -2,12 +2,17 @@ Hi Im Anthony👋
 
 I'm a Computer Engineering student at UCF
 
-I'm currently doing undergraduate research in AI/ML, gathering image annotations of solar panels to be used to train a segmentation machine learning model. I am currently interested in Robotics, Software Engineering, and AI/ML. 
+I'm currently doing undergraduate research in AI/ML, gathering image annotations of solar panels to be used to train a segmentation machine learning model. I am currently interested in Robotics, Software Engineering, Embedded Systems, and AI/ML. 
 
-My main Programming languages are Python, C, C++, and JavaScript. 
+My main skill set:
 
-Embedded: ESP32, Raspberry Pi, Jetson Orion Nano, Arduino
+Languages: C, C++, Python, Java, SQL
 
+Databases: PostgreSQL
+
+Developer Tools: Git, GitHub, VS Code, Arduino IDE, KiCad, PowerShell
+
+Embedded Systems: Arduino, ESP32, Raspberry Pi 5, Jetson Orin Nano, I2C, LiDAR, Soldering
 
 <!--
 **GreenCloverAE/GreenCloverAE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
